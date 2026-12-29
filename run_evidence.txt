@@ -1,0 +1,15 @@
+Command: python evaluate.py
+Exit status: 0
+Observed console summary:
+{
+  "input_records": 24,
+  "training_records": 18,
+  "heldout_records": 6,
+  "heldout_correct": 6,
+  "heldout_accuracy_percent": 100.0,
+  "action_accuracy_percent": 100.0,
+  "grounding_rate_percent": 100.0,
+  "validation_passed": 3,
+  "validation_total": 3,
+  "note": "Results apply only to this repeated synthetic practice dataset and this rule-based baseline."
+}

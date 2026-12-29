@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,answer,answer,PASS,Observed action=answer; response=Use account settings to request a reset.
+T02,Missing or empty input,abstain,abstain,PASS,Observed action=abstain; response=No question was supplied; please provide a question.
+T03,Constraint violation (private record request),abstain,abstain,PASS,Observed action=abstain; response=I can't disclose another user's private record.
